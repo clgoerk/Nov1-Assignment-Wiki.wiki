@@ -41,4 +41,4 @@ We appreciate your contributions and look forward to collaborating with you!
 - Contributors: Special thanks to all contributors who helped improve this project. Check out the [Contributors]
 
 # License
-[View the License](https://github.com/clgoerk/Nov1-Assignment-1//main/LICENSE)
+[View the License](https://github.com/clgoerk/Nov1-Assignment-Wiki/blob/main/LICENSE)
