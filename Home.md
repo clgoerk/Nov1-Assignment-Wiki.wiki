@@ -12,7 +12,7 @@ Explore my standout projects, technical expertise, and collaborative work in bot
 [License](#license)
 
 # Installation 
-- Open your terminal and clone the repository with: git clone https://github.com/username/Nov1-Assignment-Wiki.git
+- Open your terminal and clone the repository with: git clone https://github.com/clgoerk/Nov1-Assignment-Wiki.git
 - Move into the project folder: Nov1-Assignment-Wiki
 - On Windows: start index.html
 - On Mac: open index.html
@@ -24,7 +24,7 @@ Thank you for considering contributing to this project! Your contributions are w
 1. Fork the Repository <br>
 Click the “Fork” button on the top right corner of the repository page to create a personal copy of the project.
 2. Clone Your Fork <br>
-Use the following command to clone your forked repository to your local machine:git clone https://github.com/your-username/Nov1-Assignment-Wiki.git
+Use the following command to clone your forked repository to your local machine: git clone https://github.com/clgoerk/Nov1-Assignment-Wiki.git
 3. Create a New Branch <br>
 Before making changes, create a new branch to work on your feature or fix: git checkout -b feature/your-feature-name
 4. Make Your Changes <br>
