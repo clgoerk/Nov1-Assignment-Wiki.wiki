@@ -38,7 +38,7 @@ We appreciate your contributions and look forward to collaborating with you!
 
 # Credits
 - Inspiration: Inspired by the work of other developers and designers in the community.
-- Contributors: Special thanks to all contributors who helped improve this project. Check out the [Contributors]
+- Contributors: Special thanks to all contributors who helped improve this project. 
 
 # License
 [View the License](https://github.com/clgoerk/Nov1-Assignment-Wiki/blob/main/LICENSE)
